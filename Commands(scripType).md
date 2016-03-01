@@ -1,4 +1,6 @@
-_Currently supported commands(with examples):_
+In **"scripType"** a command statement consists of command keyword plus one or more parameters separated by _WHITESPACES_.
+
+_Currently supported commands(with examples):_ 
 * <b>line</b>
   
 Description: Draws a straight line.There are two line types supported - continuous( flag = 1 ) and dashed ( flag = 0 )
