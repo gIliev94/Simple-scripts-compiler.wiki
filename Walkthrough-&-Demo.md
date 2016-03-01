@@ -25,4 +25,4 @@ _Accomplished via the following script(see [getting started](https://github.com/
 
 
 <br></br>
-This, of cours, is but a glimpse of what one could do... With a little bit of imagination and creative design, it is fair to say you determine the limits of what you can achieve using **_"SimpleScript"_** !
+This, of course, is but a glimpse of what one could do... With a little bit of imagination and creative design, it is fair to say you determine the limits of what you can achieve using **_"SimpleScript"_** !
