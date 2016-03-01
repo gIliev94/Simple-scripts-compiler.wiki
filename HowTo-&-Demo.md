@@ -2,13 +2,13 @@ In order to fully understand how to write your scripts consider the following de
 
 _Accomplished via the following script:_ 
   
-`move 1700 750`  
+`move 1700 750`   _// Moves the cursor to desired location(x,y)._  
+`delay 500`   _// Sets up a time period to wait before next action._  
+`click right`   _// Performs a mouse button click._  
 `delay 500`  
-`click right`  
+`press W+T`  _// Performs pressing of special purpose key/shorcut._  
 `delay 500`  
-`press W+T`  
-`delay 500`  
-`text task_Four.txt`  
+`text task_Four.txt`  _// Types out the desired text as if you are doing it from the keyboard._  
 `delay 500`  
 `press ENTER`  
 `delay 500`  
@@ -20,4 +20,11 @@ _Accomplished via the following script:_
 `delay 500`  
 `press ALT+F4`  
 
+**DEMONSTRATION:**  
 <a href="https://gyazo.com/ffc48d8affb311f03a3889a23fd24905"><img src="https://i.gyazo.com/ffc48d8affb311f03a3889a23fd24905.gif" alt="https://gyazo.com/ffc48d8affb311f03a3889a23fd24905"/></a>
+
+
+<br></br>
+Of course this is but a glimpse of what one could do...   
+
+With a little bit of imagination and creative design, it is fair to say you determine the limits of what you can achieve using _"SimpleScript"_ !
