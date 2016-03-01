@@ -9,5 +9,5 @@ _Welcome to the "**SimpleScript**" wiki!_
 
 ## Helpful links:  
 
-* u  
-* y 
+* [Tips & Tricks(_How do I optimize my scripts?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Tips-&-Tricks)  
+*  [Debugging(_What to do if something goes wrong?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Debugging)
