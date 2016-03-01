@@ -7,4 +7,4 @@
 * The _WHITESPACE_ is a delimiter for identifying parameters of commands - it is **NOT ALLOWED INSIDE THE ACTUAL PARAMETERS**, _exception being the desired text parameter of the text command_.  
 
 **ADVISORY:**
-* Make yourself familiar with the [commands](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType)) at your disposal and then design the script scenario in your head, so you can have a clear idea when you begin writing it.  
+* Make yourself familiar with the [commands](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType)) at your disposal and then design the script scenario in your head, so you can have a clear idea going into writing it.  
