@@ -2,4 +2,4 @@
 
 Originally designed as an exercise environment for students. The application could certainly cover basic automation scenarios with relatively low effort required from the user, designing the script.
 
-All executable statements in the application are called commands and conform to standarts for parameters and format defined for _"scripType"_. Supported commands with description and examples are available [here](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType)).
+All executable statements in the application are called commands and conform to standarts for parameters and format defined for _"scripType"_(see [getting started](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)).
