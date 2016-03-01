@@ -10,4 +10,4 @@ _Welcome to the "**SimpleScript**" wiki!_
 ## Helpful links:  
 
 * [Tips & Tricks(_How do I optimize my scripts?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Tips-&-Tricks)  
-* [Debugging(_What do if something goes wrong?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Debugging)
+* [Debugging(_What do I do if something goes wrong?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Debugging)
