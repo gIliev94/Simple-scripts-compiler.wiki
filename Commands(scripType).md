@@ -1,5 +1,6 @@
 In **"scripType"** a command statement consists of command keyword plus one or more parameters separated by _WHITESPACES_.
 
+<br></br>
 _Currently supported commands(with examples):_ 
 * <b>line</b>
   
