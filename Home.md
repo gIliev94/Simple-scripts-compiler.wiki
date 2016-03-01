@@ -1,9 +1,7 @@
-## Welcome to the "SimpleScript" wiki!  
-   
+_Welcome to the "**SimpleScript**" wiki!_ 
 <br></br>
+## Immediate Q&A:
 
-IMMEDIATE Q&A:  
-
-* What is this? 
-* Why would I use it?
-* How do I use it?
+*  _What is this?_
+*  _Why would I use it?_ 
+*  _How do I use it?_ 
