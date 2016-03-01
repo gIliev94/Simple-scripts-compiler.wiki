@@ -1,3 +1,7 @@
+**UTILITY KNOWLEDGE:**
+* Color of the drawing board is _BLACK_ - it may seem obvious, but if your point/line is not showing up make sure the color code you have set as parameter in the statement is not for color - black.  
+* The starting point of your display has _coordinates(0,0)_ and is located in the _**TOP LEFT**_ corner.
+
 **IMPORTANT:**  
 * **DO NOT INTERFERE** with the application during execution - that is, do not use the keyboard/mouse at all until the script is finished running statements. Doing so could cause **unexpected behavior as you will be effectively creating hardware conflicts** !  
 (_Exception case being when you have started a wrong script and you do not want it to execute - interrupt it using ALT+F4._)  
