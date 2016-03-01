@@ -25,6 +25,4 @@ _Accomplished via the following script:_
 
 
 <br></br>
-Of course this is but a glimpse of what one could do...   
-
-With a little bit of imagination and creative design, it is fair to say you determine the limits of what you can achieve using _"SimpleScript"_ !
+Of course this is but a glimpse of what one could do... With a little bit of imagination and creative design, it is fair to say you determine the limits of what you can achieve using _"SimpleScript"_ !
