@@ -3,5 +3,5 @@ In case you are in need of a solution with more extensive coverage of functions/
 1. **"RoboTask"**  
 [![RoboTask vid](http://img.youtube.com/vi/UXGJZiXroA0/0.jpg)](http://www.youtube.com/watch?v=UXGJZiXroA0 "Intro")  
 
-2. **"Automation Anywhere" ** 
+2. **"Automation Anywhere"** 
 [![RoboTask vid](http://img.youtube.com/vi/MoUBfsQkf64/0.jpg)](http://www.youtube.com/watch?v=MoUBfsQkf64 "Intro")
