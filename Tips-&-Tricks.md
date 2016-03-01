@@ -1,3 +1,3 @@
-**IMPORTANT RULES:**  
+**IMPORTANT:**  
 * **DO NOT INTERFERE** with the application during execution - that is, do not use the keyboard/mouse at all until the script is finished running statements. Doing so could cause **unexpected behavior as you will be effectively creating hardware conflicts** !  
 (_Exception case being when you have started a wrong script and you do not want it to execute - interrupt it using ALT+F4._)
