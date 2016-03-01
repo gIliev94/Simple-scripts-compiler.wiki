@@ -6,4 +6,4 @@ _Table of contents:_
 
 3. [scripType(_What do I need to know to write scripts?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType))  
 
-Walktrough 
+4. [Writing your own script(_What do I do now?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Walkthrough-&-Demo)
