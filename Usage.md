@@ -4,4 +4,4 @@ Main advantages are the very **simple programming language and syntax** of state
 
 Most of the actions are designed to be used almost _"out of the box"_, even though there is still room for configuration for some of them. As per initial design you will find most success using _"SimpleScript"_ for academic/trivial/utility tasks.
 
-If you are in need of a solution with **more extensive coverage** of functions/scenarios take a look at the following alternatives.
+If you are in need of a solution with **more extensive coverage** of functions/scenarios take a look at the following [alternatives](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Alternatives).
