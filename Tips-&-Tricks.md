@@ -1,2 +1,2 @@
-**DO NOT INTERFERE** with the application during execution - that is don`t use the keyboard/mouse at all until the script is done. Doing so could cause **unexpected behavior as you will be effectively creating hardware conflicts** !  
-(_Exception case being when you have started a wrong script and you don`t want it to execute - interrupt it using ALT+F4._)
+**DO NOT INTERFERE** with the application during execution - that is do not use the keyboard/mouse at all until the script is done. Doing so could cause **unexpected behavior as you will be effectively creating hardware conflicts** !  
+(_Exception case being when you have started a wrong script and you do not want it to execute - interrupt it using ALT+F4._)
