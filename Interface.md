@@ -16,4 +16,4 @@ Labels
 Areas
 * **Status** - _ouput area representing a simple console for indication of steps in the execution of the script._   
 
-[BACK TO Getting Started](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)
+[BACK TO "Getting Started"](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)
