@@ -61,4 +61,6 @@ Description: Opens up a program by executable(.exe) or opens up a website by add
   
 Format: <i>open [executable_with_extension_included] || [address_with_prefix_www]</i>
   
-Example: <i>open notepad.exe</i>
+Example: <i>open notepad.exe</i>  
+
+[BACK TO "Getting Started"](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)
