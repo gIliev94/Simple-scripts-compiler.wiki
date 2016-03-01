@@ -1,5 +1,5 @@
 _You will only need:_
 
-* **Any Windows OS** - _It could end up working just fine on Linux, but the compatibility is not tested for it at the moment._
+* **Any Windows OS** - _It could end up working just fine on Linux, but currently unverified._
 * **Administrator rights** - _on your OS user account._
-* **JVM(Java virtual machine)** - _from JDK(Java development kit) or just JRE(Java runtime environment) of_ **version at least 1.5** !  
+* **JVM(Java virtual machine)** - _from [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or just [JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) of_ **version at least 1.5** !  
