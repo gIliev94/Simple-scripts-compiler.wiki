@@ -1,4 +1,4 @@
-In order to fully understand how to write your scripts consider the following demo script - it is one of the predefined tasks for students in Technical university of Sofia. The scenario automates common manual actions like **create, update, save, delete** for a plain text file(.txt).  
+In order to fully understand how to write your scripts consider the following demo script - it is one of the predefined task scenarios for students in Technical university of Sofia. The scenario automates common manual actions like **create, update, save, delete** for a plain text file(.txt).  
 
 _Accomplished via the following script(see [getting started](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started) if you missed it):_  
 
