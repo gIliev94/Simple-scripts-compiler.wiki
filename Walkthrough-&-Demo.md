@@ -21,7 +21,7 @@ _Accomplished via the following script(see **[getting started](https://github.co
 `press ALT+F4`  
 
 **DEMONSTRATION:**  
-<a href="https://gyazo.com/ffc48d8affb311f03a3889a23fd24905"><img src="https://i.gyazo.com/ffc48d8affb311f03a3889a23fd24905.gif" alt="https://gyazo.com/ffc48d8affb311f03a3889a23fd24905"/></a>
+![demo](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/demo.gif)
 
 
 <br></br>
