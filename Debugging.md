@@ -1,5 +1,4 @@
 **WARNING:**  
-
 * **"File selection cancelled!"** - _shows up if you have exitted the open dialog without opening a file._   
 * **"Empty file, no commands to run!"** - _shows up if you have opened empty file or file containing only whitespaces._   
 
