@@ -2,6 +2,7 @@
 * **"File selection cancelled!"** - _shows up if you have exitted the open dialog without opening a file._   
 * **"Empty file, no commands to run!"** - _shows up if you have opened empty file or file containing only whitespaces._      
 <br></br>
+
 **ERROR:**  
 * **"Unauthorized file, only .txt permitted!"** - _shows up if you try to open something other than plain text file._   
 * **"Missing/not opened file!"** - _shows up if the file you have opened is not found._  
