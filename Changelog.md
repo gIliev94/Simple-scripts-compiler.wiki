@@ -4,7 +4,7 @@
     1) Configurator set up as a batch/cmd script.
     2) 
 
-* _Changes SimpleScript 3.0_  
+* *_Changes SimpleScript 3.0_  
     1) Project converted into a Maven structure.  
     2) 
   
