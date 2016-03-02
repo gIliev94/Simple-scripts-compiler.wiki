@@ -2,6 +2,12 @@ Here you can see a brief explanation of what happens _"behind the curtain"_.
 
 _**DEVELOPPED USING:**_    
 * **JavaSE 1.5** - _most notably the `java.awt.Robot` and `java.awt.event.KeyEvent` classes._  
+* **Swing Designer 1.7.0** - _for the user interface of the compiler._    
+* **JUnit 3.8.1** - _for designing and running unit tests._  
+* **Maven 4.0** - _for resolving the dependencies(external libraries) and running JUnit tests._
+* **Log4J 1.2.17** - _for storing log files._  
+* **Launch4J 3.8** - _for packaging the complier into compact executable file._  
+* 
 
 <br></br>
 _**ARCHITECTURE:**_  
