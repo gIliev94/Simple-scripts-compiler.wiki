@@ -1,4 +1,4 @@
-<a href="https://gyazo.com/35c6e88fe76151af3190329c09a797d8"><img src="https://i.gyazo.com/35c6e88fe76151af3190329c09a797d8.png" alt="https://gyazo.com/35c6e88fe76151af3190329c09a797d8"/></a>
+![UI](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/UI.png)
 
 _**Summary of elements and their purposes:**_ 
 
