@@ -10,4 +10,4 @@ _**DEVELOPPED USING:**_
 
 <br></br>
 _**ARCHITECTURE:**_  
-[![https://gyazo.com/101622ccd0ed1bef1f7ad9eeac0c0e65](https://i.gyazo.com/101622ccd0ed1bef1f7ad9eeac0c0e65.png)](https://gyazo.com/101622ccd0ed1bef1f7ad9eeac0c0e65)
+[![architecture](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)
