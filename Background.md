@@ -7,7 +7,6 @@ _**DEVELOPPED USING:**_
 * **Maven 4.0** - _for resolving the dependencies(external libraries) and running JUnit tests._
 * **Log4J 1.2.17** - _for storing log files._  
 * **Launch4J 3.8** - _for packaging the complier into compact executable file._  
-* 
 
 <br></br>
 _**ARCHITECTURE:**_  
