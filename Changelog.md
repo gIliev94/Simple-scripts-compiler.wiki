@@ -1,7 +1,7 @@
 **Changes by _version_:**  
 
 * Changes SimpleScript 2.0
-    1. 
+    1.  WW
 
 * Changes SimpleScript 3.0
     1. Project converted into a Maven structure.  
