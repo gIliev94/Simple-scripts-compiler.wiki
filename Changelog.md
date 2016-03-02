@@ -1,9 +1,9 @@
 **Changes by _version_:**  
 
-* Changes SimpleScript 2.0  
+* _Changes SimpleScript 2.0_  
     1) Ww
 
-* Changes SimpleScript 3.0  
+* _Changes SimpleScript 3.0_  
     1) Project converted into a Maven structure.  
     2) 
   
