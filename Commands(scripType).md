@@ -66,4 +66,4 @@ Format: <i>open [executable_with_extension_included] || [address_with_prefix_www
   
 Example: <i>open notepad.exe</i>  
 
-[BACK TO "Getting Started"](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)
+**[BACK TO "Getting Started"](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**
