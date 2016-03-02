@@ -1,4 +1,4 @@
-Here you can see a brief explanation of what happens _"behind the curtain"_.  
+Here you can see a brief listing of technologies used in the making and basic depiction of what happens _"behind the curtain"_.  
 
 _**DEVELOPPED USING:**_    
 * **JavaSE 1.5** - _most notably `java.awt.Robot`,`java.awt.event.KeyEvent`,`java.lang.Runtime`._  
