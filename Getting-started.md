@@ -1,4 +1,4 @@
-_Table of contents:_  
+**_Table of contents:_**  
 
 1. **[Setting up the prerequisites.(_What do I need to have installed?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Prerequisites)**    
 
