@@ -6,7 +6,7 @@ _**Summary of elements (with their purposes) :**_
 * **OPEN** - _opens up dialog for loading of sources(plain text files - `.txt`)_  
 * **RUN** - _schedules and runs all executable commands in the loaded source in a sequence._  
 * **CLEAR** - _wipes the drawing canvas clean._  
-* **DELETE** - _removes any auto-generated sources (convenience action for students in TU Sofia)._  
+* **DELETE** - _removes any auto-generated sources(for convenience of students in TU Sofia)._  
 * **EXIT** - _closes the program immediately._  
 
 ### ![label](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/labelIcon.png) Labels:  
