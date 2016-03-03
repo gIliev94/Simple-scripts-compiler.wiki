@@ -1,6 +1,6 @@
 Here you can see a brief listing of technologies used in the making and basic depiction of what happens _"behind the curtain"_.  
 
-_**DEVELOPED USING:**_    
+### ![devtools](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/develomentIcon.png) Development tools:      
 * **JavaSE 1.5** - _most notably `java.awt.Robot`,`java.awt.event.KeyEvent`,`java.lang.Runtime`._  
 * **Swing Designer 1.7.0** - _for the user interface of the compiler._    
 * **JUnit 3.8.1** - _for designing and running unit tests._  
@@ -10,5 +10,5 @@ _**DEVELOPED USING:**_
 
 <br></br>
 <br></br>
-_**ARCHITECTURE:**_  
+### ![architecture](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/architectureIcon.png) Architecture:    
 [![architecture](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)
