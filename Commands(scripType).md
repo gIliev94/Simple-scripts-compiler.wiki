@@ -4,7 +4,7 @@ In _**scripType**_ a command statement consists of _command keyword plus one or 
 _Currently supported commands(with examples):_ 
 * <h4>LINE</h4>
   
-**Description:** _Draws a straight line. Two line types supported - continuous( flag = 1 ) and dashed ( flag = 0 )_  
+**Description:** _Draws a straight line. Line types supported - continuous( flag = 1 ) and dashed ( flag = 0 )_  
   
 **Format:** _line [# + color_hex] [start_point_X] [start_point_Y] [end_point_X] [end_point_Y] [line_type]_  
   
