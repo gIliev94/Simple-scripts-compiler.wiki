@@ -1,4 +1,4 @@
-_You will only need:_
+_Required:_
 
 * **Any Windows OS** - _It could end up working just fine on Linux, but currently unverified._
 * **Administrator rights** - _on your OS user account._
