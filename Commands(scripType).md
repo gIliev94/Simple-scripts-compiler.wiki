@@ -53,7 +53,7 @@ _Currently supported commands(with examples):_
 ***
 * <h4>TEXT</h4>
   
-**Description:** _Performs typing of text from the keyboard. In some cases limited by the local keyboard._ 
+**Description:** _Performs typing of text from the keyboard. Could be limited by a local keyboard._ 
   
 **Format:** _text [text_to_type]_
   
