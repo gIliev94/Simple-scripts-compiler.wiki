@@ -1,12 +1,13 @@
 ### _All downloads are packaged as archives(`.zip` or `.jar` ) !_   
 
-**Importable maven project:**  
+<br></br>
+### ![maven](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/mavenIcon.png) Importable maven project:    
 **[Download importable project](https://github.com/gIliev94/Simple-scripts-compiler/raw/master/SimpleScript/SimpleScriptImportableMAVEN.zip)**    
 
+<br></br>
+### ![jar](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/jarIcon.png) Executable `.jar`:    
+**[Download executable JAR](https://github.com/gIliev94/Simple-scripts-compiler/raw/master/SimpleScript/SimpleScriptExecutableJAR.jar)**  
 
-**Executable `.jar`:**  
-**[Download executable JAR](https://github.com/gIliev94/Simple-scripts-compiler/raw/master/SimpleScript/SimpleScriptExecutableJAR.jar)**    
-
-
-**Launch4J `.exe`:**    
-**[Download launch4j executable file.](https://github.com/gIliev94/Simple-scripts-compiler/raw/master/SimpleScript/SimpleScriptLaunch4JEXE.zip)**    
+<br></br>
+### ![exe](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/exeIcon.png) Launch4J `.exe`:    
+**[Download launch4j executable file.](https://github.com/gIliev94/Simple-scripts-compiler/raw/master/SimpleScript/SimpleScriptLaunch4JEXE.zip)**     
