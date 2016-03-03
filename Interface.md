@@ -11,7 +11,7 @@ _**Summary of elements (with their purposes) :**_
 
 ### ![label](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/labelIcon.png) Labels:  
 * **Resolution** - _shows current display resolution._  
-* **Window size** - _shows the canvas / drawing board size(the red rectangle in screenshot)._  
+* **Window size** - _shows the canvas / drawing board size(red rectangle in above screenshot)._  
 
 ### ![area](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/outputIcon.png) Areas:
 * **Status** - _text area acting as a simple console for indication of status during script execution._   
