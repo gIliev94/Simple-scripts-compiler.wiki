@@ -8,7 +8,7 @@ _**DEVELOPED USING:**_
 * **Log4J 1.2.17** - _for storing log files._  
 * **Launch4J 3.8** - _for packaging the complier into compact executable file._    
 
-
+<br></br>
 <br></br>
 _**ARCHITECTURE:**_  
 [![architecture](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)
