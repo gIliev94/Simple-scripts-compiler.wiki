@@ -14,6 +14,6 @@ _**Summary of elements (with their purposes) :**_
 * **Window size** - _shows the canvas/drawing board size(approximately the red rectangle on the picture)._  
 
 ### ![area](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/outputIcon.png) Areas:
-* **Status** - _ouput area representing a simple console for indication of steps in the execution of the script._   
+* **Status** - _ouput area acting as a simple console for indication of steps in the execution of the script._   
 
 **[BACK TO "Getting Started"](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**
