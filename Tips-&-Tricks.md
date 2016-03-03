@@ -1,9 +1,9 @@
-**TRIVIAL:**
+### ![info](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/trivialIcon.png) TRIVIAL: 
 * Color of the drawing board is _BLACK_ - it may seem obvious, but if your point/line is not showing up make sure the color code you have set as parameter in the statement is not for color - black.  
 * The starting point of your display has _coordinates(0,0)_ and is located in the _**TOP LEFT**_ corner.  
 
 <br></br>
-**IMPORTANT:**  
+### ![critical](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/importantIcon.png) IMPORTANT:   
 * **DO NOT INTERFERE** with the application during execution - that is, do not use the keyboard/mouse at all until the script is finished running statements. Doing so could cause **unexpected behavior as you will be effectively creating hardware conflicts** !  
 (_Exception case being when you have started a wrong script and you do not want it to execute - interrupt it using ALT+F4._)  
   
@@ -12,7 +12,7 @@
 * The _WHITESPACE_ is a delimiter for identifying parameters of commands - it is **NOT ALLOWED INSIDE THE ACTUAL PARAMETERS**, _exception being the desired text parameter of the text command_.  
 
 <br></br>
-### ![advice](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/advisoryIcon.png)ADVISORY / OPTIONAL:
+### ![advice](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/advisoryIcon.png) ADVISORY / OPTIONAL:
 * Make yourself familiar with the **[commands](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType))** at your disposal and then design the script scenario in your head, so you can have a clear idea going into writing it.  
 * Use **delay** command to setup custom delays between every action as this allows for more fluid execution and clearer vision of the processes.  
 * Unless you are **absolutely sure** what you are doing - compile your script at stages(run it after each or every other statement to verify that everything is going well so far).  
