@@ -7,7 +7,7 @@ _Currently supported commands(with examples):_
   
 **Description:** _Draws a straight line. Line types - continuous( flag = 1 ) and dashed ( flag = 0 )_  
   
-**Format:** _line [# + color_hex] [start_point_X] [start_point_Y] [end_point_X] [end_point_Y] [line_type]_  
+**Format:** _line [#_followed_by_color_hex] [start_point_X] [start_point_Y] [end_point_X] [end_point_Y] [line_type]_  
   
 **Example:** _line #00FF00 250 300 400 300 1_  
 ***
@@ -15,7 +15,7 @@ _Currently supported commands(with examples):_
 
 **Description:** _Colors a pixel(effectively draws a point)._
 
-**Format:** _point [# + color_hex] [point_X] [point_Y]_
+**Format:** _point [#_followed_by_color_hex] [point_X] [point_Y]_
   
 **Example:** _point #FFFFFF 500 250_
 ***
@@ -31,15 +31,15 @@ _Currently supported commands(with examples):_
   
 **Description:** _Performs a click of a mouse button. Only generic buttons supported, i.e. - left, right._
   
-**Format:** _click [button]_
+**Format:** _click [left] || [right] || [leftdouble]_
   
 **Example:** _click leftdouble_
 ***
 * <h4>PRESS</h4>
   
-**Description:** _Performs pressing of a special purpose button/combination(shortcut). Support is restricted to predefined use cases for now._
+**Description:** _Performs pressing of a special purpose button/combination(shortcut). Currently a limited set available._
   
-**Format:** _press [special_button] || [special_button + any_button]_
+**Format:** _press [special_purpose_button] || [special_purpose_button + another_button]_
   
 **Example:** _press ALT+F4_
 ***
@@ -53,17 +53,17 @@ _Currently supported commands(with examples):_
 ***
 * <h4>TEXT</h4>
   
-**Description:** _Performs typing of text from the keyboard. Of course in some cases support is limited by the locally installed keyboard._ 
+**Description:** _Performs typing of text from the keyboard. In some cases limited by the locally installed keyboard._ 
   
-**Format:** _text [text_plus_optional_special_symbols]_
+**Format:** _text [text_to_type]_
   
 **Example:** _text It`s something like this._
 ***
 * <h4>OPEN</h4>
   
-**Description:** _Opens up a program by executable(.exe) or opens up a website by address(leading with www prefix) in the default browser._
+**Description:** _Starts up an external program in a new process OR opens up a page in the default browser by its URL (needs `www` prefix)._
   
-**Format:** _open [executable_with_extension_included] || [address_with_prefix_www]_
+**Format:** _open [file_name_with_extension] || [www_followed_by_URL]_
   
 **Example:** _open notepad.exe_  
 
