@@ -1,4 +1,4 @@
-_Welcome to the "**SimpleScript**" wiki!_
+_Welcome to the **SimpleScript** wiki!_
 <br></br>
 ## [![logo](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/simpleScriptIcon.png)](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/simpleScriptIcon.png) Immediate Q&A:
 
