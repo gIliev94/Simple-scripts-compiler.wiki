@@ -6,7 +6,7 @@ _Currently supported commands(with examples):_
   
 **Description:** _Draws a straight line. Two line types supported - continuous( flag = 1 ) and dashed ( flag = 0 )_  
   
-**Format:** _line [#color_hex_representation] [start_point_X] [start_point_Y] [end_point_X] [end_point_Y] [line_type]_  
+**Format:** _line [# + color_hex] [start_point_X] [start_point_Y] [end_point_X] [end_point_Y] [line_type]_  
   
 **Example:** _line #00FF00 250 300 400 300 1_  
 ***
