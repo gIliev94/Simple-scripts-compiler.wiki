@@ -12,5 +12,6 @@ _Welcome to the **SimpleScript** wiki!_
 * **[Downloads (_Where can I get the complier?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Downloads)**  
 * **[Debugging (_What do I do if something goes wrong?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Debugging)**  
 * **[Tips & Tricks (_How do I optimize my scripts?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Tips-&-Tricks)**    
-* **[Changes (_What was introduced or modified?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Changelog)**
+* **[Changes (_What was introduced or modified?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Changelog)**  
+* **[Other alternatives (_What if I need something else?_)] (https://github.com/gIliev94/Simple-scripts-compiler/wiki/Alternatives)**  
 
