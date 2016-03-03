@@ -1,4 +1,3 @@
-Core info: a list of tools used in the development and general depiction of what happens _"behind the curtain"_.    
 Summary of tools used in development and depiction of what happens _"behind the curtain"_.
 
 ### ![devtools](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/develomentIcon.png) Development tools:      
