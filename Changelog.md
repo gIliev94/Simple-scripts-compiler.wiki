@@ -8,7 +8,7 @@ Changes by _version_: (`@`marks the current version.)
 
  **_SimpleScript 2.0_**  
     * Configurator set up as a batch/cmd script.  
-    * More shortcuts/special buttons support added.  
+    * More shortcuts / special purpose buttons support added.  
     * Improved exception messages and handling.  
 
 
