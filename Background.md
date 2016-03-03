@@ -1,4 +1,4 @@
-Here you can see a brief listing of technologies used in the making and basic depiction of what happens _"behind the curtain"_.  
+Here you can see a brief listing of tools used in the development and general depiction of what happens _"behind the curtain"_.  
 
 ### ![devtools](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/develomentIcon.png) Development tools:      
 * **JavaSE 1.5** - _most notably `java.awt.Robot`,`java.awt.event.KeyEvent`,`java.lang.Runtime`._  
