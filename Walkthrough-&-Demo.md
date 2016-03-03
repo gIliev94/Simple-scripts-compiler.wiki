@@ -20,7 +20,8 @@ _Accomplished via the following script(see **[getting started](https://github.co
 `delay 500`  
 `press ALT+F4`  
 
-**DEMONSTRATION:**  
+<br></br>
+### ![demo](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/demoIcon.png) Demonstration:    
 ![demo](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/demo.gif)
 
 
