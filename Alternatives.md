@@ -1,4 +1,4 @@
-In case you are in need of a solution with more extensive coverage of functions/scenarios here are some suggestions:
+In case you are in need of a solution with more extensive coverage of functions / scenarios here are some suggestions:
 
 1. [_PAID_] **[RoboTask](https://www.automationanywhere.com/products/automation-software)**  
 [![RoboTask vid](http://img.youtube.com/vi/UXGJZiXroA0/0.jpg)](http://www.youtube.com/watch?v=UXGJZiXroA0 "Intro")  
