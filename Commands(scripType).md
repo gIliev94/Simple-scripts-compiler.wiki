@@ -61,7 +61,7 @@ _Currently supported commands(with examples):_
 ***
 * <h4>OPEN</h4>
   
-**Description:** _Starts up program as a new process OR opens up a page(in the default browser) by URL (needs `www` prefix)._
+**Description:** _Starts a program as a new process / opens a page(in default browser) by URL (needs `www` prefix)._
   
 **Format:** _open [file_name_with_extension] || [www_followed_by_URL]_
   
