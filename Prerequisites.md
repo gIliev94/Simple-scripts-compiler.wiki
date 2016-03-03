@@ -1,4 +1,4 @@
-_Required:_
+### ![requirements](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/requirementsIcon.png) Required:  
 
 * **Any Windows OS** - _It could end up working just fine on Linux, but currently unverified._
 * **Administrator rights** - _on your OS user account._
