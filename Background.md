@@ -1,4 +1,5 @@
-Core info: a list of tools used in the development and general depiction of what happens _"behind the curtain"_.  
+Core info: a list of tools used in the development and general depiction of what happens _"behind the curtain"_.    
+Information on the list of tools used in development + depiction of what happens _"behind the curtain"_.
 
 ### ![devtools](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/develomentIcon.png) Development tools:      
 * **JavaSE 1.5** - _most notably `java.awt.Robot`,`java.awt.event.KeyEvent`,`java.lang.Runtime`._  
