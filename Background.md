@@ -12,4 +12,4 @@ _Summary of tools used in development and depiction of what happens **"behind th
 <br></br>
 <br></br>
 ### ![architecture](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/architectureIcon.png) Architecture:    
-[![architecture](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)
+![architecture](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/ARCHITECTURE.png)
