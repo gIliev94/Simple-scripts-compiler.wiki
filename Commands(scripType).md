@@ -37,7 +37,7 @@ _Currently supported commands(with examples):_
 ***
 * <h4>PRESS</h4>
   
-**Description:** _Performs pressing of a special purpose button/combination(shortcut). Currently a limited set available._
+**Description:** _Performs pressing of a special purpose button / combination(shortcut). A limited set is currently  available._
   
 **Format:** _press [special_purpose_button] || [special_purpose_button + another_button]_
   
