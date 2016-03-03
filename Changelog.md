@@ -1,10 +1,10 @@
-**_SimpleScript 3.0_**     
+### ![current](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/currentVersionIcon.png)_SimpleScript 3.0_     
     * Project converted into Maven managed.  
     * Configurator and compiler packaged into a single executable file.  
     * Added logging capabilites.  
     * Added visual aids to signify success/fail of execution.   
 
- **_SimpleScript 2.0_**  
+### _SimpleScript 2.0_  
     * Configurator set up as a batch/cmd script.  
     * More shortcuts / special purpose buttons support added.  
     * Improved exception messages and handling.  
