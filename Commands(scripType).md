@@ -7,7 +7,7 @@ _Currently supported commands(with examples):_
   
 **Description:** _Draws a straight line. Line types - continuous( flag = 1 ) and dashed ( flag = 0 )_  
   
-**Format:** _line [#_followed_by_color_hex] [start_point_X] [start_point_Y] [end_point_X] [end_point_Y] [line_type]_  
+**Format:** _line [#_followed_by_hex_color] [start_point_X] [start_point_Y] [end_point_X] [end_point_Y] [line_type]_  
   
 **Example:** _line #00FF00 250 300 400 300 1_  
 ***
@@ -15,7 +15,7 @@ _Currently supported commands(with examples):_
 
 **Description:** _Colors a pixel(effectively draws a point)._
 
-**Format:** _point [#_followed_by_color_hex] [point_X] [point_Y]_
+**Format:** _point [#_followed_by_hex_color] [point_X] [point_Y]_
   
 **Example:** _point #FFFFFF 500 250_
 ***
