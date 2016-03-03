@@ -29,7 +29,7 @@ _Currently supported commands(with examples):_
 ***
 * <h4>CLICK</h4>
   
-**Description:** _Performs a click of a mouse button. Only generic button clicks supported, i.e. - left, right, double click left._
+**Description:** _Performs a click of a mouse button. Only generic buttons supported - left, right._
   
 **Format:** _click [button]_
   
