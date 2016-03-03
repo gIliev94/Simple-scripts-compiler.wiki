@@ -1,12 +1,12 @@
-Changes by _version_: (`@ `Marks the current version.)  
+Changes by _version_: (`@ `marks the current version.)  
 
-* @ **_Changes SimpleScript 3.0_**  
+* @ **_SimpleScript 3.0_**  
     1) Project converted into a Maven structure.  
     2) Configurator and compiler packaged into a single executable file.  
     3) Added logging capabilites.  
     4) Added visual aids to signify success/fail of execution.   
 
-* **_Changes SimpleScript 2.0_**  
+* **_SimpleScript 2.0_**  
     1) Configurator set up as a batch/cmd script.  
     2) More shortcuts/special buttons support added.  
     3) Improved exception messages and handling.  
