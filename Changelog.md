@@ -1,6 +1,6 @@
 Changes by _version_: (`@ `marks the current version.)  
 
- @ **_SimpleScript 3.0_**  
+**_SimpleScript 3.0_**  @  
     * Project converted into Maven managed.  
     * Configurator and compiler packaged into a single executable file.  
     * Added logging capabilites.  
