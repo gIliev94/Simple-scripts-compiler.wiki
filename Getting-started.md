@@ -1,4 +1,4 @@
-### ![tutorial](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/tutorialIcon.png) Table of contents:  
+## ![tutorial](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/tutorialIcon.png) Table of contents:  
 
 1. **[Setting up the prerequisites. (_What do I need installed beforehand?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Prerequisites)**    
 
