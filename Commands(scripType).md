@@ -3,7 +3,7 @@ In _**scripType**_ a command statement consists of _command keyword plus one or 
 <br></br>
 _Currently supported commands(with examples):_
 <br></br>
-* <h4>LINE</h4>
+### ![line](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) LINE
   
 **Description:** _Draws a straight line. Line types - continuous( flag = 1 ) and dashed ( flag = 0 )_  
   
@@ -11,7 +11,7 @@ _Currently supported commands(with examples):_
   
 **Example:** _line #00FF00 250 300 400 300 1_  
 ***
-* <h4>POINT</h4>
+### ![point](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) POINT
 
 **Description:** _Colors a pixel(effectively draws a point)._
 
@@ -19,7 +19,7 @@ _Currently supported commands(with examples):_
   
 **Example:** _point #FFFFFF 500 250_
 ***
-* <h4>MOVE</h4>
+### ![move](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) MOVE
 
 **Description:** _Moves the mouse cursor to a specified location._
 
@@ -27,7 +27,7 @@ _Currently supported commands(with examples):_
 
 **Example:** _move 1000 600_
 ***
-* <h4>CLICK</h4>
+### ![click](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) CLICK
   
 **Description:** _Performs a click of a mouse button. Only generic buttons supported, i.e. - left, right._
   
@@ -35,7 +35,7 @@ _Currently supported commands(with examples):_
   
 **Example:** _click leftdouble_
 ***
-* <h4>PRESS</h4>
+### ![press](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) PRESS
   
 **Description:** _Performs pressing of a special purpose button / combination(shortcut). A limited set is currently  available._
   
@@ -43,7 +43,7 @@ _Currently supported commands(with examples):_
   
 **Example:** _press ALT+F4_
 ***
-* <h4>DELAY</h4>
+### ![delay](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) DELAY
   
 **Description:** _Delays next automation operation by given time in miliseconds._ 
   
@@ -51,7 +51,7 @@ _Currently supported commands(with examples):_
   
 **Example:** _delay 2000_
 ***
-* <h4>TEXT</h4>
+### ![text](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) TEXT
   
 **Description:** _Performs typing of text from the keyboard. Could be limited by a local keyboard._ 
   
@@ -59,7 +59,7 @@ _Currently supported commands(with examples):_
   
 **Example:** _text It`s something like this._
 ***
-* <h4>OPEN</h4>
+### ![open](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) OPEN
   
 **Description:** _Starts a program as a new process / opens a page(in default browser) by URL (needs `www` prefix)._
   
