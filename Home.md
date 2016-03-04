@@ -4,7 +4,8 @@ _Welcome to the **SimpleScript** wiki!_
 
 *  **[What is this?](https://github.com/gIliev94/Simple-scripts-compiler/wiki/About)**  
 *  **[Why would I use it?](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Usage)**  
-*  **[How do I use it?](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**    
+*  **[How do I use it?](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**      
+
 
 
 ## ![logo] (https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/simpleScriptIcon.png)  Helpful links:  
