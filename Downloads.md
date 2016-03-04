@@ -3,7 +3,7 @@
 _There is no complicated installing procedures - just download and extract / run._
 
 <br></br>
-### Importable Maven project ![maven](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/mavenIcon.png) :    
+### Importable Maven project ![maven](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/mavenIcon.png) : 
 ![zip](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/zipIcon.png) **[Download importable project](https://github.com/gIliev94/Simple-scripts-compiler/raw/master/SimpleScript/SimpleScriptImportableMAVEN.zip)**    
 
 ### Executable `.jar`![jar](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/jarIcon.png) :    
