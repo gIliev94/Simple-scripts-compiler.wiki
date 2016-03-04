@@ -5,7 +5,7 @@
     * Added visual aids to signify success/fail of execution.   
 
 ### ![deprecated](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/testVersionIcon.png) _SimpleScript 2.0_  
-    * Configurator set up as a batch/cmd script.  
+    * Configurator set up as a batch / cmd script.  
     * More shortcuts / special purpose buttons support added.  
     * Improved exception messages and handling.  
 
