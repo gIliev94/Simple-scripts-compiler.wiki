@@ -1,5 +1,5 @@
 ### ![](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/warningIcon.png) Warning:
-* **"File selection cancelled!"** - _shows up if you have exitted the open dialog without opening a file._   
+* **"File selection cancelled!"** - _shows up if you have cancelled the open dialog._   
 * **"Empty file, no commands to run!"** - _shows up if you have opened empty file or file containing only whitespaces._      
 <br></br>
 
