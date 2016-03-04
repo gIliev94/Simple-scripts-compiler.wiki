@@ -1,5 +1,7 @@
 ### _All downloads are packaged as archives(`.zip` or `.jar` ) !_   
 
+There is no complicated installing process - download and extract / run.
+
 <br></br>
 ### Importable Maven project ![maven](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/mavenIcon.png) :    
 ![zip](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/zipIcon.png) **[Download importable project](https://github.com/gIliev94/Simple-scripts-compiler/raw/master/SimpleScript/SimpleScriptImportableMAVEN.zip)**    
