@@ -1,5 +1,5 @@
 ### ![info](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/trivialIcon.png) Trivial: 
-* Color of the drawing board is _BLACK_ - it may seem obvious, but if your point/line is not showing up make sure the color code you have set as parameter in the statement is not for color - black.  
+* Color of the canvas is _BLACK_ - it may seem obvious, but if your point/line is not showing up make sure the color code you have set as parameter in the statement is not for color - black.  
 * The starting point of your display has _coordinates(0,0)_ and is located in the _**TOP LEFT**_ corner.  
 
 <br></br>
