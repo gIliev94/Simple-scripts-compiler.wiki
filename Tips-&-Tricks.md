@@ -1,5 +1,6 @@
 ### ![info](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/trivialIcon.png) Trivial: 
 * Color of the canvas is _BLACK_ - it may seem obvious, but if your point/line is not showing up make sure the color code you have set as parameter in the statement is not for color - black.  
+
 * The starting point of your display has _coordinates(0,0)_ and is located in the _**TOP LEFT**_ corner.  
 
 <br></br>
@@ -14,5 +15,7 @@
 <br></br>
 ### ![advice](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/optionalIcon.png) Advisory / Optional:
 * Make yourself familiar with the **[commands](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType))** at your disposal and then design the script scenario in your head, so you can have a clear idea going into writing it.  
+
 * Use **delay** command to setup custom delays between every action as this allows for more fluid execution and clearer vision of the processes.  
+
 * Unless you are **absolutely sure** what you are doing - compile your script at stages(run it after each or every other statement to verify that everything is going well so far).  
