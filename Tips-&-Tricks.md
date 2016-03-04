@@ -16,6 +16,6 @@
 ### ![advice](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/optionalIcon.png) Advisory / Optional:
 * Make yourself familiar with the **[commands](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType))** at your disposal and then design the script scenario in your head, so you can have a clear idea going into writing it.  
 
-* Use **delay** command to setup custom delays between every action as this allows for more fluid execution and clearer vision of the processes.  
+* Use **[delay](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Commands(scripType)#-delay)** command to setup custom delays between every action as this allows for more fluid execution and clearer vision of the processes.  
 
 * Unless you are **absolutely sure** what you are doing - compile your script at stages(run it after each or every other statement to verify that everything is going well so far).  
