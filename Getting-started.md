@@ -2,7 +2,7 @@
 
 1. **[Setting up the prerequisites. (_What do I need installed beforehand?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Prerequisites)**    
 
-2. **[Getting the software. (_What do I download it from?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Downloads)**  
+2. **[Downloading the software. (_What do I download it from?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Downloads)**  
 
 3. **[Getting to know the interface. (_What is this and that for?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Interface)**    
   
