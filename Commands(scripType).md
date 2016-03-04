@@ -65,6 +65,6 @@ _Available commands(with examples):_
   
 **Format:** _open [file_name_with_extension] || [www_followed_by_URL]_
   
-**Example:** _open notepad.exe_  
-<br></br>
+**Example:** _open notepad.exe_   
+<br></br>  
 **[BACK TO "Getting Started"](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**
