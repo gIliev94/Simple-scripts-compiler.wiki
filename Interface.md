@@ -16,4 +16,5 @@ _**Summary of elements (with their purposes) :**_
 ### ![area](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/outputIcon.png) Areas:
 * **Status** - _text area acting as a simple console for indication of status during script execution._   
 
+<br></br>
 **[BACK TO "Getting Started"](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**
