@@ -4,7 +4,7 @@
 <br></br>
 
 ### ![](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/errorIcon.png) Error:
-* **"Unauthorized file, only .txt permitted!"** - _shows up if you try to open file that does not end with txt._   
+* **"Unauthorized file, only .txt permitted!"** - _shows up if you try to open something other than a plain text file._   
 * **"Missing/not opened file!"** - _shows up if the file you have opened is not found._  
 * **"Illegal format for color, use # prefix!"** - _shows up when the color parameter is input in invalid format._  
 * **"There is no such command: ... "** - _shows up when the command keyword is invalid._  
