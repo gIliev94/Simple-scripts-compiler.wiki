@@ -11,6 +11,6 @@
 
 
 <br></br>  
-There could be extensions of the current version - most likely to provide additional commands to cover more use cases. UI design could also be revisited a bit, but it is not a priority.  
+There could be extensions of the current version - most likely to provide additional commands to cover more use cases. UI design could also be revisited a bit, but it is currently not a priority.  
 
 _**The general idea is for it to remain compatible with older versions of Java.**_
