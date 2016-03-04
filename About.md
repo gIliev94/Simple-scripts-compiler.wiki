@@ -2,6 +2,6 @@
        
 For the purpose of simplicity the actual scripting happens through the use of a very simplistic facade - language, called **_scripType_**, designed specifically for this compiler.  
 
-Originally ment to be an exercise environment for students. Although the compiler could certainly cover basic automation scenarios with relatively low effort required from the user, designing the script.
+Originally ment to be an exercise environment for students. Although the compiler certainly covers basic automation scenarios with relatively low effort required from the user, designing the script.
 
 All executable statements within the script are called commands and conform to standarts for parameters and format defined for _**scripType**_ (see **[getting started](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**).
