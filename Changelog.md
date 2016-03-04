@@ -2,7 +2,7 @@
     * Project converted into Maven managed.  
     * Configurator and compiler packaged into a single executable file.  
     * Added logging capabilites.  
-    * Added visual aids to signify success/fail of execution.   
+    * Added visual aids to signify success / fail of execution.   
 
 ### ![deprecated](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/testVersionIcon.png) _SimpleScript 2.0_  
     * Configurator set up as a batch / cmd script.  
