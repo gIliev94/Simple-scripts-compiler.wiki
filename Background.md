@@ -2,7 +2,7 @@ _Summary of tools used in development and depiction of what happens **"behind th
 <br></br>
 
 ### ![devtools](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/develomentIcon.png) Development tools:      
-* **JavaSE 1.5** - _most notably `java.awt.Robot`,`java.awt.event.KeyEvent`,`java.lang.Runtime`._  
+* **JavaSE 1.5** - _most notably [`java.awt.Robot`](http://docs.oracle.com/javase/1.5.0/docs/api/java/awt/Robot.html),`java.awt.event.KeyEvent`,`java.lang.Runtime`._  
 * **Swing Designer 1.7.0** - _for the user interface of the compiler._    
 * **JUnit 3.8.1** - _for designing and running unit tests._  
 * **Maven 4.0** - _for resolving the dependencies(external libraries) and running JUnit tests._
