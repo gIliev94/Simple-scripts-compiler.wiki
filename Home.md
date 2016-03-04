@@ -6,8 +6,7 @@ _Welcome to the **SimpleScript** wiki!_
 *  **[Why would I use it?](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Usage)**  
 *  **[How do I use it?](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Getting-started)**      
 
-
-
+<br></br>
 ## ![logo] (https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/simpleScriptIcon.png)  Helpful links:  
 
 * **[Downloads (_Where can I get the complier?_)](https://github.com/gIliev94/Simple-scripts-compiler/wiki/Downloads)**  
