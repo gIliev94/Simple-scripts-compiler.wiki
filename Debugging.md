@@ -9,4 +9,4 @@
 * **"Illegal format for color, use # prefix!"** - _shows up when the color parameter is input in invalid format._  
 * **"There is no such command: ... "** - _shows up when the command keyword is invalid._  
 * **"Wrong format of command: ..."** -  _shows up when the command format is invalid._  
-* **"Cannot find mapping for character [..] on this keyboard:"** - _shows up when the key is missing/not resolved for your local keyboard._  
+* **"Cannot find mapping for character [..] on this keyboard:"** - _shows up when the key is missing / not resolved for your local keyboard._  
