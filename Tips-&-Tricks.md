@@ -5,7 +5,7 @@
 
 <br></br>
 ### ![critical](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/importantIcon.png) Important:   
-* **DO NOT INTERFERE** with the application during execution - that is, do not use the keyboard / mouse at all until the script is finished running statements. Doing so could cause **unexpected behavior as you will be creating hardware conflicts** !  
+* **DO NOT INTERFERE** with the application during execution - do not use the keyboard / mouse at all until the script is finished running statements. Doing so could cause **unexpected behavior as you will be creating hardware conflicts** !  
 (_Exception being when you have started a wrong script, which you do not want to execute - go ahead and interrupt it using ALT+F4._)  
   
 * If you have edited your script code, reload the source using _OPEN_ button and the dialog - the file should still be marked so just press _ENTER_.  
