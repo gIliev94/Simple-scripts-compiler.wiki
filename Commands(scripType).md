@@ -1,7 +1,7 @@
 In _**scripType**_ a command statement consists of _command keyword plus one or more parameters_ separated by _WHITESPACES_.
 
 <br></br>
-_Currently supported commands(with examples):_
+Currently supported commands(with examples):
 <br></br>
 ### ![line](https://github.com/gIliev94/Simple-scripts-compiler/blob/master/SimpleScript/wiki/commandTestIcon.png) LINE
   
